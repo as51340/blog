@@ -35,7 +35,7 @@ CI passes `submodules: recursive` to `actions/checkout`, so deploys don't need m
 
 Articles live under `content/<section>/` where section ∈ `engineering/`, `football/`, `about/`. Each section has an `_index.md` that controls the section landing page; individual posts are siblings.
 
-`config.yml` declares `params.mainSections: [articles]`, but the actual on-disk sections are `engineering` and `football`. The homepage uses `profileMode` (config.yml), so the `mainSections` mismatch isn't currently visible — keep this in mind if switching the homepage to a post list.
+`config.yml` declares `params.mainSections: [articles]`, but the actual on-disk sections are `engineering` and `football`. The homepage (`layouts/index.html`) is a redirect to `/engineering/`, so the `mainSections` mismatch isn't currently visible — keep this in mind if switching the homepage to a post list.
 
 Menu entries (`menu.main` in `config.yml`) are wired to `/about/`, `/engineering/`, `/football/` — adding a new top-level section means updating both the directory **and** the menu.
 

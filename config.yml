@@ -29,18 +29,6 @@ params:
     ShowCodeCopyButtons: true
     ShowToc: true
 
-    profileMode:
-        # Disable to populate home page with 'mainSections' content
-        enabled: true
-        title: Andi's blog
-        description: |
-
-          Hello, I am Andi Skrgat and I write about various topics interesting to me, mostly related to software engineering. The main reason for writing is the fact that it helps me to understand the topic better and not forget it. I hope you will find something useful here.
-        # imageWidth: 120
-        # imageHeight: 120
-        # buttons:
-        #    - name: Don't click me
-        #      url: https://www.youtube.com/watch?v=dQw4w9WgXcQ
     mainSections:
       - articles
 
