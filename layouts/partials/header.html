@@ -101,9 +101,6 @@
         </div>
         {{- $currentPage := . }}
         <ul id="menu">
-            <li>
-                <a href="/blog" title="Home"><span>Home</span></a>
-            </li>
             {{- range .Site.Menus.main }}
             {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
             {{- $page_url:= $currentPage.Permalink | absLangURL }}
